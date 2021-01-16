@@ -18,7 +18,7 @@
 
 1. 次のソフトウェアをインストールします。
 
-   - [Visual Studio Code](https://code.visualstudio.com/) (VS Code in short)
+   - [Visual Studio Code](https://code.visualstudio.com/) （略称 VS Code）
    - [Node.js](https://nodejs.org/)
 
 2. 次の VS Code 拡張機能をインストールします。
